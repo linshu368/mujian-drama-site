@@ -367,7 +367,7 @@
     const note = document.createElement('div');
     note.className = 'demo-disclosure';
     note.textContent = window.MujianPaymentAdapter.mode === 'mock'
-      ? '提示：当前未配置真实支付商户参数，点击“确认支付并获取 API Key”将走预留支付适配器模拟完成支付并签发演示 API Key。'
+      ? '完成支付并签发 API Key。'
       : '点击确认后将拉起支付流程，支付成功后自动签发专属 API Key。';
 
     const payBtn = document.createElement('button');
